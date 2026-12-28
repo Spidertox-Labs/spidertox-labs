@@ -30,26 +30,26 @@ This repository contains the official **SpiderTox Labs website**: a fast, static
 
 | Product | What it is |
 | --- | --- |
-| [**Intelli**](https://github.com/spidertox/Intelli) | AI coding workspace for Android — coding agents, terminal, editor, and browser tools on your phone. |
-| [**Intelli for VS Code**](https://github.com/spidertox/Intelli-vscode-extension) | Intelli integration for Visual Studio Code. |
-| [**Intelli Browser Bridge**](https://github.com/spidertox/Intelli-browser-extension) | Chrome extension that connects your browser to Intelli. |
+| [**Intelli**](https://github.com/Spidertox-Labs/Antitox-Code) | AI coding workspace for Android — coding agents, terminal, editor, and browser tools on your phone. |
+| [**Intelli for VS Code**](https://github.com/Spidertox-Labs/Antitox-vscode-extension) | Intelli integration for Visual Studio Code. |
+| [**Intelli Browser Bridge**](https://github.com/Spidertox-Labs/Antitox-browser-extension) | Chrome extension that connects your browser to Intelli. |
 
 ### Ecosystem
 
 | Product | What it is |
 | --- | --- |
-| [**Intelli Plugins**](https://github.com/spidertox/Intelli-plugins) | Plugins that extend Intelli. |
-| [**Intelli Pets**](https://github.com/spidertox/Intelli-pets) | Companion pets for the Intelli workspace. |
-| [**Intelli Mini Apps**](https://github.com/spidertox/Intelli-mini-apps) | Small apps that run inside Intelli. |
-| [**Intelli Languages**](https://github.com/spidertox/Intelli-languages) | Language support for Intelli. |
+| [**Intelli Plugins**](https://github.com/Spidertox-Labs/Antitox-Code-plugins) | Plugins that extend Intelli. |
+| [**Intelli Pets**](https://github.com/Spidertox-Labs/Antitox-Code-pets) | Companion pets for the Intelli workspace. |
+| [**Intelli Mini Apps**](https://github.com/Spidertox-Labs/Antitox-mini-apps) | Small apps that run inside Intelli. |
+| [**Intelli Languages**](https://github.com/Spidertox-Labs/Antitox-languages) | Language support for Intelli. |
 
 ### Companion tools
 
 | Product | What it is |
 | --- | --- |
-| [**Intelli Termux:X12**](https://github.com/spidertox/Termux-x12) | X11 display companion for the Intelli terminal. |
-| [**Intelli Termux:API**](https://github.com/spidertox/Termux-api) | Android device API access from the terminal. |
-| [**Intelli Bootstrap**](https://github.com/spidertox/Termux-botstrap) | Bootstrap packages for the Intelli Linux environment. |
+| [**Intelli Termux:X12**](https://github.com/Spidertox-Labs/Termux-x12) | X11 display companion for the Intelli terminal. |
+| [**Intelli Termux:API**](https://github.com/Spidertox-Labs/Termux-api) | Android device API access from the terminal. |
+| [**Intelli Bootstrap**](https://github.com/Spidertox-Labs/Termux-botstrap) | Bootstrap packages for the Intelli Linux environment. |
 
 > Companion tools build on the upstream [Termux](https://termux.dev) projects — full credit and licenses belong to their original authors.
 

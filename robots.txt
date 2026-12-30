@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://spidertox-labs.pages.dev/sitemap.xml

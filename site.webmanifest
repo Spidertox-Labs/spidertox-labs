@@ -1,0 +1,28 @@
+{
+  "name": "SpiderTox Labs",
+  "short_name": "SpiderTox",
+  "description": "Developer tools that fit in your pocket — AntiTox Code, KSHANA, SOCA and LAYA.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0810",
+  "theme_color": "#0A0810",
+  "icons": [
+    {
+      "src": "/assets/favicon-64.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/logo-3d.webp",
+      "sizes": "768x768",
+      "type": "image/webp",
+      "purpose": "any"
+    }
+  ]
+}

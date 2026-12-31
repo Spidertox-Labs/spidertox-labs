@@ -1,0 +1,36 @@
+# SpiderTox Labs
+
+> Independent open-source developer-tools lab founded by KRISHNA (spidertox) in Mithila, India. "We don't chase the future. We spin it."
+
+## Core Pages
+- [SpiderTox Labs Home](https://spidertox-labs.pages.dev/): Overview of AntiTox Code, KSHANA, SOCA, LAYA, privacy, security, and community channels.
+- [KRISHNA — Wiki](https://spidertox-labs.pages.dev/wiki/): Biography and project index for KRISHNA (spidertox), founder of SpiderTox Labs.
+- [AntiTox Code — Wiki](https://spidertox-labs.pages.dev/wiki/antitox-code/): Detailed documentation of AntiTox Code (formerly Intelli AI), platforms, features, history, and repositories.
+
+## Products & Projects
+- **AntiTox Code** (formerly Intelli AI, package `ai.intelli`, GPL-3.0): Android coding workspace for AI coding agents (including ACP agents), code editor, Linux terminal, built-in browser, Pages, and mini apps. Website: https://antitox-code.pages.dev/ · Repo: https://github.com/Spidertox-Labs/Antitox-Code · Releases: https://github.com/Spidertox-Labs/Antitox-Code/releases
+- **AntiTox Code for VS Code**: Sidebar extension for Windows, macOS, and Linux. Repo: https://github.com/Spidertox-Labs/Antitox-vscode-extension · Marketplace: https://marketplace.visualstudio.com/items?itemName=spidertox.antitox-vscode-extension
+- **AntiTox Browser Bridge & Ecosystem**:
+  - Browser Bridge (Chrome): https://github.com/Spidertox-Labs/Antitox-browser-extension
+  - Plugins: https://github.com/Spidertox-Labs/Antitox-Code-plugins
+  - Mini Apps: https://github.com/Spidertox-Labs/Antitox-mini-apps
+  - Pets: https://github.com/Spidertox-Labs/Antitox-Code-pets
+  - Languages / Translations: https://github.com/Spidertox-Labs/Antitox-languages
+  - Termux Companions: https://github.com/Spidertox-Labs/Termux-x12, https://github.com/Spidertox-Labs/Termux-api, https://github.com/Spidertox-Labs/Termux-botstrap
+- **KSHANA (क्षण)**: Experimental symbol-based programming language designed for AI coding agents, compiling via C to native binaries with a self-hosted compiler. Repo: https://github.com/spidertox/kshana
+- **SOCA (SpiderTox Labs Open Computer Agent)**: Open computer-use agent core for Android written in Rust and KSHANA with a policy engine blocking sensitive apps and requiring approval for critical actions. Repo: https://github.com/spidertox/SOCA · Reddit: https://www.reddit.com/user/spidertox/comments/1yx9rse/
+- **LAYA**: Open-source Android music player with a liquid glass UI, synced lyrics, and local and network playback. Org: https://github.com/Spidertox-Labs
+
+## Official Profiles & Community
+- GitHub Org: https://github.com/Spidertox-Labs
+- Founder GitHub: https://github.com/spidertox
+- DEV.to: https://dev.to/spidertox
+- X: https://x.com/Krishna_slxy
+- Instagram: https://instagram.com/krx.builds
+- Peerlist: https://peerlist.io/spidertox
+- HackerNoon: https://hackernoon.com/u/spidertox
+- InfoQ: https://www.infoq.com/profile/KRISHNA-KR.1/
+- Medium: https://medium.com/@arya6_57531
+- Linktree: https://linktr.ee/spidertox
+- Telegram: https://t.me/spidertoxlabs
+- Discord: https://discord.gg/TvtxRqtPv
